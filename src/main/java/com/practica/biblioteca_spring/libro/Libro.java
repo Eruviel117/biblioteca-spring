@@ -1,4 +1,4 @@
 package com.practica.biblioteca_spring.libro;
 
-public class Libro {
+public record Libro(Long id, String titulo, String autor, int anioPublicacion) {
 }
